@@ -2,7 +2,7 @@
 
 # Aryan Singh
 
-### `Software Engineering · Machine Learning · Cybersecurity`
+### `Software Engineering · Machine Learning · Cybersecurity · Android`
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0d1117?style=flat-square&logo=linkedin&logoColor=white&labelColor=161b22)](https://linkedin.com/in/aaryansingh-775242317)
 [![Email](https://img.shields.io/badge/Email-Contact-0d1117?style=flat-square&logo=gmail&logoColor=EA4335&labelColor=161b22)](mailto:aaryansinngh8@gmail.com)
@@ -23,7 +23,7 @@
 HEP Bhopal, DTG Department
 - Designed and built a **Digital Work Order Management System** replacing manual, paper-based tracking — full-stack app with React.js frontend, FastAPI backend, PostgreSQL database.
 - Developed RESTful APIs and relational schemas for work-order creation, assignment, and status tracking.
-- Built an **AI-powered document Q&A system** for natural-language search over internal technical documentation, cutting manual lookup time for engineering staff.
+- Built an **AI-powered document Q&A system** for natural-language search over internal technical documentation.
 
 ---
 
@@ -46,30 +46,30 @@ HEP Bhopal, DTG Department
 
 ## Projects
 
+**[CampusConnect — University Club & Community Hub](https://github.com/Aaryansinngh/CampusConnect)**
+`Kotlin` `Android` `XML` `Material Design 3` `MVVM` `Firebase`
+- Native Android app for club discovery, campus feed, event registration, user profiles, and role-based student/admin workflows.
+- Offline data fallback for demos; documented architecture, setup, and screenshots, with a verified Gradle debug build.
+
 **[JARVIS — Local-First AI Desktop Assistant](https://github.com/Aaryansinngh/jarvis-dev)**
 `Python` `FastAPI` `ChromaDB` `Ollama` `SQLite`
 - Privacy-preserving personal AI assistant with a knowledge-graph memory layer (SQLite), semantic codebase indexing via RAG (ChromaDB), and fully local LLM inference through Ollama.
 - FastAPI backend with a browser-based frontend; cold-start latency optimized to under 5 seconds via lazy-loaded ML pipelines.
 
-**[ML Intelligent Firewall — Real-Time Intrusion Detection System](https://github.com/Aaryansinngh/ml-intelligent-firewall)**
-`Python` `LightGBM` `CICIDS2018` `GridSearchCV`
-- Real-time ML-based firewall trained on CIC-IDS-2018, 96–98% detection accuracy, inference under 1ms/sample.
-- GridSearchCV tuning and decision-threshold optimization to minimize false-positive rate for inline, production-style deployment.
-
-**PETER — Personal Execution and Task Engine Runtime**
-`Python` `FastAPI` `WebSockets`
-- Plugin-based automation system with a scored intent-arbitration engine and a three-layer memory architecture for context-aware task execution.
-- Native plugins for browser control, Gmail, and Spotify on a unified FastAPI + WebSocket server for real-time orchestration.
+**[Smart Irrigation Recommendation System](https://smart-irrigation-fuzzy.onrender.com)**
+`Python` `Mamdani Fuzzy Inference` `NASA POWER` `Streamlit`
+- Fuzzy-inference system that recommends irrigation for pearl millet in Jaipur from NASA POWER weather data.
+- Evaluated against FAO-56 evapotranspiration concepts; deployed live on Render.
 
 ---
 
 ## Skills
 
-**Languages:** Python · C/C++ · JavaScript · SQL
+**Languages:** Python · Kotlin · Java · C/C++ · JavaScript · SQL
 **Backend & Systems:** FastAPI · WebSockets · REST APIs · SQLite · PostgreSQL · ChromaDB
-**Machine Learning:** Scikit-learn · LightGBM · Optuna · GridSearchCV · SMOTE · ROC-AUC · Feature Engineering
+**Machine Learning:** Scikit-learn · LightGBM · TensorFlow/Keras · Optuna · GridSearchCV · SMOTE · RAG · Fuzzy Inference · ROC-AUC · Feature Engineering
 **Cybersecurity:** Intrusion Detection · Network Traffic Analysis · Threat Detection · Secure System Design
-**Tools:** Git · Linux · VS Code · CICFlowMeter · Jupyter · Android Studio
+**Tools:** Git · Linux · VS Code · CICFlowMeter · Jupyter · Streamlit · Render · Android Studio
 
 ---
 
